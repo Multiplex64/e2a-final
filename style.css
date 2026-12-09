@@ -9,6 +9,11 @@ body{
   font-weight: 900;
   letter-spacing: 4px;
   text-transform: uppercase;
+}
+
+.display-3d-1 {
+  transform: perspective(500px) rotateX(12deg) rotateY(-8deg);
+  margin-right:50px;
   color: #ff4d6d;
   /* Stacked shadows create the 3D extrusion */
   text-shadow:
@@ -18,9 +23,20 @@ body{
     4px 4px 0 #590d22,
     5px 5px 0 #420818,
     8px 10px 15px rgba(0, 0, 0, 0.6);
-  /* Optional 3D perspective angle */
-  transform: perspective(500px) rotateX(12deg) rotateY(-8deg);
-  padding-right:50px;
+}
+
+.display-3d-2 {
+  transform: perspective(500px) rotateX(-12deg) rotateY(8deg);
+  margin-left:50px;
+  color: #4dff5f;
+  /* Stacked shadows create the 3D extrusion */
+  text-shadow:
+    1px 1px 0 #18c92d,
+    2px 2px 0 #13a430,
+    3px 3px 0 #0f801e,
+    4px 4px 0 #0d5916,
+    5px 5px 0 #08420e,
+    8px 10px 15px rgba(0, 0, 0, 0.6);
 }
 
 .p100 {
@@ -40,4 +56,8 @@ body{
 
 .limit {
   max-width: 720px;
+}
+
+.pad {
+  padding: 20px;
 }
