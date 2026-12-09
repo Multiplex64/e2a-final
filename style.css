@@ -1,6 +1,7 @@
-body{
-  border:0;
-  margin:0;
+body {
+  border: 0;
+  margin: 0;
+  font-family: "Roboto", "Arial", sans-serif;
 }
 
 .display-3d {
@@ -13,7 +14,7 @@ body{
 
 .display-3d-1 {
   transform: perspective(500px) rotateX(12deg) rotateY(-8deg);
-  margin-right:50px;
+  margin-right: 50px;
   color: #ff4d6d;
   /* Stacked shadows create the 3D extrusion */
   text-shadow:
@@ -27,7 +28,7 @@ body{
 
 .display-3d-2 {
   transform: perspective(500px) rotateX(-12deg) rotateY(8deg);
-  margin-left:50px;
+  margin-left: 50px;
   color: #4dff5f;
   /* Stacked shadows create the 3D extrusion */
   text-shadow:
@@ -39,19 +40,35 @@ body{
     8px 10px 15px rgba(0, 0, 0, 0.6);
 }
 
+.display-3d-3 {
+  transform: perspective(500px) rotateX(50deg) rotateY(0deg) rotateZ(3deg);
+  margin-left: 50px;
+  color: #4dd5ff;
+  /* Stacked shadows create the 3D extrusion */
+  text-shadow:
+    0px 1px 0 #18a8c9,
+    0px 2px 0 #1382a4,
+    0px 3px 0 #0f6b80,
+    0px 4px 0 #0d4959,
+    0px 5px 0 #083142,
+    0px 10px 15px rgba(0, 0, 0, 0.6);
+}
+
 .p100 {
   height: 100dvh;
 }
 
 .black {
-  color:white;
+  color: white;
   background-color: black;
 }
 
 .centerbox {
   display: flex;
-  justify-content: center; /* Centers horizontally */
-  align-items: center;     /* Centers vertically */
+  justify-content: center;
+  /* Centers horizontally */
+  align-items: center;
+  /* Centers vertically */
 }
 
 .limit {
