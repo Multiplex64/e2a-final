@@ -1,0 +1,17 @@
+body {
+  border: 0;
+  margin: 0;
+  font-family: "Roboto", "Arial", sans-serif;
+}
+
+.centerbox {
+  display: flex;
+  justify-content: center;
+  /* Centers horizontally */
+  align-items: center;
+  /* Centers vertically */
+}
+
+.pad {
+  padding: 30px;
+}
