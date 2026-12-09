@@ -4,6 +4,26 @@ body {
   font-family: "Roboto", "Arial", sans-serif;
 }
 
+main {
+  display: grid;
+  display: grid;
+  grid-template-rows: 1 fr, 80px;
+  grid-auto-flow: row;
+  gap: 0px;
+  height: 100dvh;
+  overflow: hidden;
+
+  #top {
+    overflow-y: auto;
+    min-height: 0;
+  }
+
+  #bottom {
+    height: 100px;
+    background-color: lightgray;
+  }
+}
+
 .display-3d {
   font-family: 'Impact', 'Arial Black', sans-serif;
   font-size: 96px;
