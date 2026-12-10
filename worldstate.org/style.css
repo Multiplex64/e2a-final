@@ -98,3 +98,15 @@ main {
 .pad {
   padding: 30px;
 }
+
+.quote {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+
+  &::before {
+    content: '"';
+    display: inline-block;
+    font-size: 50px;
+    height: 16px;
+  }
+}
