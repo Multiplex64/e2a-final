@@ -1,0 +1,21 @@
+.display-3d-1 {
+  transform: perspective(500px) rotateX(12deg) rotateY(-8deg);
+  margin-right: 50px;
+  color: #ff4d6d;
+  /* Stacked shadows create the 3D extrusion */
+  text-shadow:
+    1px 1px 0 #c9184a,
+    2px 2px 0 #a4133c,
+    3px 3px 0 #800f2f,
+    4px 4px 0 #590d22,
+    5px 5px 0 #420818,
+    8px 10px 15px rgba(0, 0, 0, 0.6);
+}
+
+.display-3d {
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  font-size: 96px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
