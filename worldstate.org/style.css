@@ -24,12 +24,18 @@ main {
   }
 }
 
+@keyframes fade {
+  from { opacity: 0.8; }
+  to { opacity: 1; }
+}
+
 .display-3d {
   font-family: 'Impact', 'Arial Black', sans-serif;
   font-size: 96px;
   font-weight: 900;
   letter-spacing: 4px;
   text-transform: uppercase;
+  animation: fade 1s ease-in-out infinite alternate;
 }
 
 .display-3d-1 {
@@ -61,7 +67,7 @@ main {
 }
 
 .display-3d-3 {
-  transform: perspective(500px) rotateX(50deg) rotateY(0deg) rotateZ(3deg);
+  transform: perspective(500px) rotateX(40deg) rotateY(0deg) rotateZ(3deg);
   margin-left: 50px;
   color: #4dd5ff;
   /* Stacked shadows create the 3D extrusion */
