@@ -1,0 +1,15 @@
+.centerbox {
+  display: flex;
+  justify-content: center;
+  /* Centers horizontally */
+  align-items: center;
+  /* Centers vertically */
+}
+
+.limit {
+  max-width: 720px;
+}
+
+.pad {
+  padding: 30px;
+}
