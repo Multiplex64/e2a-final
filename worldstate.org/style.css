@@ -110,3 +110,7 @@ main {
     height: 16px;
   }
 }
+
+.adbox {
+  cursor: pointer;
+}
