@@ -36,6 +36,10 @@ main {
   letter-spacing: 4px;
   text-transform: uppercase;
   animation: fade 1s ease-in-out infinite alternate;
+  transition: 0.2s;
+  &:hover {
+    transform: perspective(500px) rotateX(0deg) rotateY(0deg) rotateZ(0);
+  }
 }
 
 .display-3d-1 {
