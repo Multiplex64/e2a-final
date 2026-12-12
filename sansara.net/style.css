@@ -8,6 +8,7 @@
 
 .limit {
   max-width: 720px;
+  text-align: center;
 }
 
 .pad {
@@ -75,5 +76,21 @@
 
   100% {
     transform: rotateX(360deg) rotateY(360deg);
+  }
+}
+
+.quote {
+  font-style: italic;
+
+  &::before,
+  &::after {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    content: '"';
+    display: inline-block;
+    font-size: 32px;
+    line-height: 16px;
+    position: relative;
+    top: 4px;
   }
 }
