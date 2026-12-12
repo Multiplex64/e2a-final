@@ -5,7 +5,7 @@
     if (all) {
       elements.forEach((item, index) => {
         const randomSrc =
-          "../clikc.ads/" + ads[Math.floor(Math.random() * ads.length)];
+          "clikc.ads/" + ads[Math.floor(Math.random() * ads.length)];
         item.src = randomSrc + "/ad.png";
         item.onclick = function () {
           window.location.href = randomSrc + "/";
