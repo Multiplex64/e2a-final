@@ -16,7 +16,7 @@
         const randomIndex1 = Math.floor(Math.random() * elements.length);
         const randomElement = elements[randomIndex1];
         const randomIndex2 = Math.floor(Math.random() * ads.length);
-        const randomSrc = "../clikc.ads/" + ads[randomIndex2];
+        const randomSrc = "clikc.ads/" + ads[randomIndex2];
         randomElement.src = randomSrc + "/ad.png";
         randomElement.onclick = function () {
           window.location.href = randomSrc + "/";
