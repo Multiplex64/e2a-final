@@ -1,5 +1,5 @@
 {
-  const ads = ["yale", "ford", "clikc", "dyk"];
+  const ads = ["yale", "ford", "clikc", "dyk", "pocketmonster"];
   function setAds(all = false) {
     const elements = document.querySelectorAll(".adbox");
     if (all) {
