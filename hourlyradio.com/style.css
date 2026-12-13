@@ -1,0 +1,15 @@
+.post {
+  border-left: 4px solid black;
+  width: 100%;
+  padding-left: 10px;
+  transition: 0.5s;
+  background-color: white;
+}
+
+.post:hover{
+  background-color: lightgrey;
+}
+
+body {
+  background-color: azure;
+}
