@@ -9,6 +9,7 @@ button {
   &:active {
     border: 5px inset;
   }
+  text-decoration: none;
 }
 
 body {
