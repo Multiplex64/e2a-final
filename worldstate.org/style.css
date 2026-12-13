@@ -4,23 +4,17 @@ body {
   font-family: "Roboto", "Arial", sans-serif;
 }
 
-main {
-  display: grid;
-  display: grid;
-  grid-template-rows: 1 fr, 80px;
-  grid-auto-flow: row;
-  gap: 0px;
-  height: 100dvh;
-  overflow: hidden;
-
-  #top {
-    overflow-y: auto;
-    min-height: 0;
-  }
-
-  #bottom {
-    height: 100px;
+#bottom {
+  position: fixed;
+  z-index: 100;
+  bottom:0;
+  left:0;
+  right:0;
+  div {
     background-color: lightgray;
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
   }
 }
 
