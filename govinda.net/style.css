@@ -1,0 +1,30 @@
+a,
+button {
+  padding:2px;
+  border: 5px outset;
+  background-color: #ddd;
+  color:black;
+  &:active {
+    border: 5px inset;
+  }
+}
+
+body {
+  background-color: lightgrey;
+  text-align: left;
+  font-family: 'Courier New', Courier, monospace;
+  padding: 10px;
+}
+
+main {
+  border: 5px ridge;
+  max-width: 800px;
+  margin: auto;
+  background-color: #ffffff;
+  background-image: linear-gradient(to top, #aaa 1px, transparent 1px);
+  background-size: 100% 3px;
+}
+
+p {
+  padding:5px 10px;
+}
