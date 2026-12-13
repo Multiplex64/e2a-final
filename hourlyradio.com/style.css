@@ -13,3 +13,8 @@
 body {
   background-color: azure;
 }
+
+.adbox {
+  cursor: pointer;
+  margin: auto;
+}
