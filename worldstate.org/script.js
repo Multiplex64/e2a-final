@@ -16,7 +16,7 @@
   // 2. Run every time the window is resized
   window.addEventListener("resize", handleResize);
 
-  const ads = ["sos", "twh", "savage", "ford", "clikc", "dyk"];
+  const ads = ["sos", "twh", "savage", "ford", "clikc", "dyk", "golf"];
   function setAds(all = false) {
     const elements = document.querySelectorAll(".adbox");
     if (all) {
