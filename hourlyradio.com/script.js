@@ -1,4 +1,4 @@
-const ads = ["sos", "twh", "savage", "ford", "clikc", "dyk", "golf"];
+const ads = ["sos", "twh", "ford", "clikc", "dyk", "golf"];
 function setAds(all = false) {
   const elements = document.querySelectorAll(".adbox");
   if (all) {
