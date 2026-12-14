@@ -17,7 +17,11 @@ body {
   }
 }
 
-p::first-letter {
+:not(#thanks) > p::first-letter {
   font-size: 2rem;
   font-weight: bold;
+}
+
+#thanks {
+  text-align: center;
 }
